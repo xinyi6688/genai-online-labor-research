@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Exploratory academic research on generative AI and online labor markets at East China Normal University.">
+  <title>GenAI and Online Labor Market Research</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fbfaf7;
+      --ink: #192924;
+      --body: #3c5047;
+      --accent: #285646;
+      --line: #d8ded5;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      border-top: .35rem solid var(--accent);
+      font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { max-width: 66rem; margin: 0 auto; padding: 0 2rem; }
+    header { padding: clamp(2.8rem, 9vw, 6rem) 0 2.5rem; }
+    p { margin: 0; color: var(--body); }
+    .affiliation { margin-bottom: 1rem; color: var(--accent); font-weight: 650; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.12; }
+    h1 { max-width: 16ch; margin: 0; font-size: clamp(2.55rem, 7vw, 5.25rem); letter-spacing: -.047em; }
+    h2 { margin: 0 0 .7rem; font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 600; }
+    .stage { margin-top: 1.8rem; max-width: 72ch; padding: .75rem 1.1rem; border-left: .2rem solid var(--accent); background: #ecf1ec; }
+    .stage strong { color: var(--ink); }
+    .background { border-top: 1px solid var(--line); padding: 2rem 0; }
+    .background p { max-width: 72ch; }
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+      border-top: 1px solid var(--line);
+      padding: 2rem 0 clamp(3rem, 8vw, 5rem);
+    }
+    @media (max-width: 40rem) {
+      main { padding: 0 1.25rem; }
+      .principles { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="affiliation">East China Normal University, Business Analytics</p>
+      <h1>GenAI and Online Labor Market Research</h1>
+      <p class="stage"><strong>Current stage</strong> — Research exploration and API feasibility assessment.</p>
+    </header>
+    <section class="background" aria-labelledby="background">
+      <h2 id="background">Research background and purpose</h2>
+      <p>Generative AI may change which tasks employers outsource, which skills they seek, and how they describe and budget for work on online labor platforms. This project is assessing whether authorized access to project and bidding data could support academic research on how these patterns change over time.</p>
+    </section>
+    <div class="principles">
+      <section aria-labelledby="purpose">
+        <h2 id="purpose">Non-commercial academic research</h2>
+        <p>The project is solely for academic research. Current feasibility work uses small, read-only checks within the platform's permitted scope. Any larger study would depend on the relevant platform permissions and institutional review requirements.</p>
+      </section>
+      <section aria-labelledby="privacy">
+        <h2 id="privacy">Data privacy and research ethics</h2>
+        <p>Feasibility checks record field availability and aggregate diagnostics. This site displays no credentials, user identifiers, or individual records. Any subsequent study would minimize data access and follow applicable research ethics, privacy, and data retention requirements.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
